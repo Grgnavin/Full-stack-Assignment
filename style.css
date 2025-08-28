@@ -231,6 +231,13 @@ body {
     text-align: center;
     justify-content: center;
 }
+.badge {
+  display: inline-block;
+  padding: 0.3rem 0.75rem; /* add breathing space */
+  border-radius: 9999px;   /* pill shape */
+  font-size: 0.875rem;     /* smaller text */
+  font-weight: 500;
+}
 
 .glow-card:hover {
     border-color: hsl(180, 100%, 50%, 0.5);

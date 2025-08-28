@@ -1,166 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML Fundamentals - DevPortfolio</title>
-    <meta name="description" content="Learn HTML fundamentals and semantic markup" />
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Fundamentals - DevPortfolio</title>
+  <meta name="description" content="Learn HTML fundamentals and semantic markup" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-brand gradient-text">DevPortfolio</a>
-            
-            <div class="nav-menu">
-                <a href="index.html" class="nav-link">Portfolio</a>
-                <a href="html.html" class="nav-link active">HTML</a>
-                <a href="css.html" class="nav-link">CSS</a>
-                <a href="javascript.html" class="nav-link">JavaScript</a>
-                <a href="bootstrap.html" class="nav-link">Bootstrap</a>
-                <a href="fullstack.html" class="nav-link">Full Stack</a>
-            </div>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand gradient-text">DevPortfolio</a>
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link">Portfolio</a>
+        <a href="html.html" class="nav-link active">HTML</a>
+        <a href="css.html" class="nav-link">CSS</a>
+        <a href="javascript.html" class="nav-link">JavaScript</a>
+        <a href="bootstrap.html" class="nav-link">Bootstrap</a>
+        <a href="fullstack.html" class="nav-link">Full Stack</a>
+      </div>
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
 
-            <button class="nav-toggle" id="navToggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Hero -->
+      <header class="hero-section">
+        <h1 class="hero-title floating">HTML Fundamentals</h1>
+        <p class="hero-subtitle">
+          HTML (HyperText Markup Language) is the skeleton of the web. It gives structure, meaning, and organization to every website.
+        </p>
+      </header>
+
+      <!-- Intro -->
+      <section class="intro-section">
+        <div class="glow-card">
+          <h3 class="section-title glow-text">What is HTML?</h3>
+          <p class="intro-text">
+            HTML is made up of <strong>elements</strong>, which are represented by tags. Each element has a purpose: headings structure titles, paragraphs hold text, lists organize items, and so on.
+          </p>
+          <p class="intro-text">
+            Semantic HTML helps browsers, search engines, and assistive technologies understand the content of your page better.
+          </p>
         </div>
-    </nav>
+      </section>
 
-    <!-- Main Content -->
-    <main class="main-content">
-        <div class="container">
-            <!-- Hero Section -->
-            <header class="hero-section">
-                <h1 class="hero-title floating">HTML Fundamentals</h1>
-                <p class="hero-subtitle">The backbone of the web - HTML (HyperText Markup Language) structures content and gives meaning to web pages.</p>
-            </header>
+      <!-- Key Concepts -->
+      <section class="skills-section">
+        <h3 class="section-heading glow-text">Key Semantic Elements</h3>
+        <div class="journey-grid">
+          <div class="journey-card floating">
+            <div class="journey-icon bg-gradient-primary">📰</div>
+            <h4 class="journey-title">Article</h4>
+            <p class="journey-description">Used for self-contained content like a blog post or news entry.</p>
+          </div>
+          <div class="journey-card floating" style="animation-delay:.2s">
+            <div class="journey-icon bg-gradient-secondary">📑</div>
+            <h4 class="journey-title">Section</h4>
+            <p class="journey-description">Groups related content together under a common theme or purpose.</p>
+          </div>
+          <div class="journey-card floating" style="animation-delay:.4s">
+            <div class="journey-icon bg-gradient-accent">🎯</div>
+            <h4 class="journey-title">Aside</h4>
+            <p class="journey-description">Holds secondary content like sidebars, related links, or ads.</p>
+          </div>
+        </div>
+      </section>
 
-            <!-- Introduction -->
-            <section class="intro-section">
-                <div class="glow-card">
-                    <h3 class="section-title glow-text">What is HTML?</h3>
-                    <p class="intro-text">
-                        HTML is the standard markup language for creating web pages. It describes the structure of a web page 
-                        using elements and tags. Think of HTML as the skeleton of a website - it provides the basic structure 
-                        that everything else builds upon.
-                    </p>
-                    <p class="intro-text">
-                        Every element in HTML is wrapped in tags, like &lt;h1&gt; for headings, &lt;p&gt; for paragraphs, 
-                        and &lt;div&gt; for containers. These elements can have attributes that provide additional information 
-                        or styling hooks.
-                    </p>
-                </div>
-            </section>
+      <!-- Demo Code -->
+      <section class="journey-section">
+        <h3 class="section-heading glow-text">Demo: A Semantic HTML Layout</h3>
+        <div class="glow-card">
+          <p class="intro-text">This example shows how semantic HTML elements fit together in a typical page layout.</p>
 
-            <!-- Key Concepts -->
-            <section class="skills-section">
-                <h3 class="section-heading glow-text">Key Concepts</h3>
-                
-                <div class="journey-grid">
-                    <div class="journey-card floating" style="animation-delay: 0s;">
-                        <div class="journey-icon bg-gradient-primary">
-                            <span>🏗️</span>
-                        </div>
-                        <h4 class="journey-title">Semantic HTML</h4>
-                        <p class="journey-description">
-                            Using meaningful HTML elements like &lt;header&gt;, &lt;main&gt;, &lt;section&gt;, and &lt;footer&gt; 
-                            to create well-structured, accessible websites.
-                        </p>
-                    </div>
+          <div class="code-block">
+            <div class="code-header">
+              <span class="code-language">HTML</span>
+              <button class="code-copy">Copy</button>
+            </div>
+            <div class="code-content">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Semantic HTML Demo&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+      &lt;h1&gt;My Semantic Page&lt;/h1&gt;
+      &lt;nav&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#articles"&gt;Articles&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
 
-                    <div class="journey-card floating" style="animation-delay: 0.2s;">
-                        <div class="journey-icon bg-gradient-secondary">
-                            <span>🆕</span>
-                        </div>
-                        <h4 class="journey-title">HTML5 Elements</h4>
-                        <p class="journey-description">
-                            Modern HTML5 introduces new elements like &lt;article&gt;, &lt;aside&gt;, &lt;nav&gt;, 
-                            and multimedia elements for richer web experiences.
-                        </p>
-                    </div>
+    &lt;main&gt;
+      &lt;section id="articles"&gt;
+        &lt;article&gt;
+          &lt;h2&gt;Learning HTML&lt;/h2&gt;
+          &lt;p&gt;HTML gives structure to content on the web.&lt;/p&gt;
+        &lt;/article&gt;
+        &lt;article&gt;
+          &lt;h2&gt;Why Semantic Tags?&lt;/h2&gt;
+          &lt;p&gt;They improve accessibility, SEO, and readability.&lt;/p&gt;
+        &lt;/article&gt;
+      &lt;/section&gt;
 
-                    <div class="journey-card floating" style="animation-delay: 0.4s;">
-                        <div class="journey-icon bg-gradient-accent">
-                            <span>📋</span>
-                        </div>
-                        <h4 class="journey-title">Document Structure</h4>
-                        <p class="journey-description">
-                            Every HTML document starts with &lt;!DOCTYPE html&gt; and includes &lt;head&gt; for metadata 
-                            and &lt;body&gt; for visible content.
-                        </p>
-                    </div>
-                </div>
-            </section>
+      &lt;aside&gt;
+        &lt;h3&gt;Did you know?&lt;/h3&gt;
+        &lt;p&gt;The first version of HTML was released in 1993.&lt;/p&gt;
+      &lt;/aside&gt;
+    &lt;/main&gt;
 
-            <!-- Code Example -->
-            <section class="journey-section">
-                <h3 class="section-heading glow-text">Complete HTML Example</h3>
-                <div class="glow-card">
-                    <p class="intro-text">
-                        Here's a complete HTML document that demonstrates proper structure, semantic elements, and organization. 
-                        This example shows how to create a simple but well-structured webpage with navigation, content sections, and a footer.
-                    </p>
-                    <div class="code-block">
-                        <div class="code-header">
-                            <span class="code-language">HTML</span>
-                            <button class="code-copy">Copy</button>
-                        </div>
-                        <div class="code-content"><!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Webpage</title>
-</head>
-<body>
-    <header>
-        <h1>Welcome to My Website</h1>
-        <nav>
+    &lt;footer&gt;
+      &lt;p&gt;&amp;copy; 2024 Semantic Demo&lt;/p&gt;
+    &lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+            </div>
+          </div>
+
+          <div class="glow-card" style="margin-top:2rem;background:var(--muted)">
+            <h4 class="journey-title" style="color:var(--primary)">What this demo shows:</h4>
             <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+              <li>Use of semantic tags: <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code></li>
+              <li>Navigation with meaningful links</li>
+              <li>Content structured for both humans and machines</li>
+              <li>Cleaner, more accessible HTML layout</li>
             </ul>
-        </nav>
-    </header>
-    
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I'm learning web development and loving every moment!</p>
-        </section>
-        
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <p>Feel free to reach out and connect with me.</p>
-        </section>
-    </main>
-    
-    <footer>
-        <p>&copy; 2024 My Website. All rights reserved.</p>
-    </footer>
-</body>
-</html>
-            </div>
-                </div>
-                    <div class="glow-card" style="margin-top: 2rem; background: var(--muted); padding: 1.5rem;">
-                        <h4 class="journey-title" style="color: var(--primary); margin-bottom: 1rem;">What this code does:</h4>
-                        <ul style="color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.6;">
-                            <li>Creates a complete HTML5 document with proper DOCTYPE declaration</li>
-                            <li>Uses semantic elements for better accessibility and SEO</li>
-                            <li>Includes navigation with internal links</li>
-                            <li>Organizes content into logical sections</li>
-                            <li>Provides a responsive viewport meta tag for mobile devices</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
+          </div>
         </div>
-    </main>
+      </section>
+    </div>
+  </main>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
