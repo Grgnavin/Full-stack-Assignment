@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development - DevPortfolio</title>
+    <meta name="description" content="Learn full stack development and complete web application architecture" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand gradient-text">DevPortfolio</a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Portfolio</a>
+                <a href="html.html" class="nav-link">HTML</a>
+                <a href="css.html" class="nav-link">CSS</a>
+                <a href="javascript.html" class="nav-link">JavaScript</a>
+                <a href="bootstrap.html" class="nav-link">Bootstrap</a>
+                <a href="fullstack.html" class="nav-link active">Full Stack</a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <header class="hero-section">
+                <h1 class="hero-title floating">Full Stack Development</h1>
+                <p class="hero-subtitle">Full stack development combines frontend, backend, and database technologies to build complete web applications from start to finish.</p>
+            </header>
+
+            <!-- Introduction -->
+            <section class="intro-section">
+                <div class="glow-card">
+                    <h3 class="section-title glow-text">What is Full Stack Development?</h3>
+                    <p class="intro-text">
+                        Full stack development involves working with both the frontend (client-side) and backend (server-side) 
+                        of web applications. A full stack developer can build complete web applications, from the user interface 
+                        that users interact with to the server logic and database that power the application.
+                    </p>
+                    <p class="intro-text">
+                        This comprehensive approach allows developers to understand how all parts of a web application work together, 
+                        making them valuable team members who can contribute to any part of a project and understand the big picture.
+                    </p>
+                </div>
+            </section>
+
+            <!-- The Stack -->
+            <section class="skills-section">
+                <h3 class="section-heading glow-text">The Full Stack</h3>
+                
+                <div class="journey-grid">
+                    <div class="journey-card floating" style="animation-delay: 0s;">
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div class="journey-icon bg-gradient-primary">
+                                <span>🎨</span>
+                            </div>
+                            <h4 class="journey-title" style="color: var(--primary);">Frontend</h4>
+                            <p style="color: var(--muted-foreground); font-size: 0.9rem;">User interface and user experience</p>
+                        </div>
+                        
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(180, 100%, 50%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">HTML</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(180, 100%, 50%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">CSS</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(180, 100%, 50%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">JavaScript</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(180, 100%, 50%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">React</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(180, 100%, 50%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Vue</div>
+                        </div>
+                    </div>
+
+                    <div class="journey-card floating" style="animation-delay: 0.2s;">
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div class="journey-icon bg-gradient-secondary">
+                                <span>⚙️</span>
+                            </div>
+                            <h4 class="journey-title" style="color: var(--secondary);">Backend</h4>
+                            <p style="color: var(--muted-foreground); font-size: 0.9rem;">Server-side logic and APIs</p>
+                        </div>
+                        
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(260, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Node.js</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(260, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Python</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(260, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Java</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(260, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Express</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(260, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Django</div>
+                        </div>
+                    </div>
+
+                    <div class="journey-card floating" style="animation-delay: 0.4s;">
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div class="journey-icon bg-gradient-accent">
+                                <span>🗄️</span>
+                            </div>
+                            <h4 class="journey-title" style="color: var(--accent);">Database</h4>
+                            <p style="color: var(--muted-foreground); font-size: 0.9rem;">Data storage and management</p>
+                        </div>
+                        
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(300, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">PostgreSQL</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(300, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">MongoDB</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(300, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">MySQL</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(300, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Redis</div>
+                            <div style="padding: 0.5rem 0.75rem; background: hsl(300, 100%, 60%, 0.1); border-radius: var(--radius); text-center; font-size: 0.9rem; font-weight: 500;">Firebase</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Architecture Flow -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">How It All Connects</h3>
+                <div class="glow-card">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <h4 class="journey-title" style="color: var(--secondary);">Full Stack Architecture Flow</h4>
+                    </div>
+                    
+                    <div style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+                        <!-- Frontend -->
+                        <div style="flex: 1; text-align: center;">
+                            <div style="width: 5rem; height: 5rem; background: var(--gradient-primary); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">
+                                🎨
+                            </div>
+                            <h5 style="font-weight: 600; color: var(--primary); margin-bottom: 0.5rem;">Frontend</h5>
+                            <p style="font-size: 0.9rem; color: var(--muted-foreground);">User Interface<br>React, HTML, CSS, JS</p>
+                        </div>
+
+                        <!-- Arrow -->
+                        <div style="font-size: 2rem; color: var(--primary);">↕️</div>
+
+                        <!-- Backend -->
+                        <div style="flex: 1; text-align: center;">
+                            <div style="width: 5rem; height: 5rem; background: var(--gradient-secondary); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">
+                                ⚙️
+                            </div>
+                            <h5 style="font-weight: 600; color: var(--secondary); margin-bottom: 0.5rem;">Backend</h5>
+                            <p style="font-size: 0.9rem; color: var(--muted-foreground);">Server & APIs<br>Node.js, Express, Python</p>
+                        </div>
+
+                        <!-- Arrow -->
+                        <div style="font-size: 2rem; color: var(--secondary);">↕️</div>
+
+                        <!-- Database -->
+                        <div style="flex: 1; text-align: center;">
+                            <div style="width: 5rem; height: 5rem; background: var(--gradient-accent); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">
+                                🗄️
+                            </div>
+                            <h5 style="font-weight: 600; color: var(--accent); margin-bottom: 0.5rem;">Database</h5>
+                            <p style="font-size: 0.9rem; color: var(--muted-foreground);">Data Storage<br>PostgreSQL, MongoDB</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding: 1rem; background: var(--muted); border-radius: var(--radius);">
+                        <p style="font-size: 0.9rem; color: var(--muted-foreground); text-align: center;">
+                            <strong>Flow:</strong> User interacts with Frontend → Frontend sends requests to Backend → 
+                            Backend processes data with Database → Response flows back to Frontend → User sees results
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learning Path -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">Your Full Stack Journey</h3>
+                
+                <div class="glow-card">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                        <div>
+                            <h4 class="journey-title" style="color: var(--primary);">Learning Path</h4>
+                            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div style="width: 0.5rem; height: 0.5rem; background: var(--primary); border-radius: 50%;"></div>
+                                    <span style="font-size: 0.9rem;">Start with HTML, CSS, and JavaScript foundations</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div style="width: 0.5rem; height: 0.5rem; background: var(--primary); border-radius: 50%;"></div>
+                                    <span style="font-size: 0.9rem;">Learn a frontend framework (React, Vue, or Angular)</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div style="width: 0.5rem; height: 0.5rem; background: var(--secondary); border-radius: 50%;"></div>
+                                    <span style="font-size: 0.9rem;">Master a backend language (Node.js, Python, or Java)</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div style="width: 0.5rem; height: 0.5rem; background: var(--secondary); border-radius: 50%;"></div>
+                                    <span style="font-size: 0.9rem;">Understand databases and SQL</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div style="width: 0.5rem; height: 0.5rem; background: var(--accent); border-radius: 50%;"></div>
+                                    <span style="font-size: 0.9rem;">Learn deployment and DevOps basics</span>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div style="width: 0.5rem; height: 0.5rem; background: var(--accent); border-radius: 50%;"></div>
+                                    <span style="font-size: 0.9rem;">Build complete projects and portfolio</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="journey-title" style="color: var(--primary);">Popular Stacks</h4>
+                            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                                <div style="padding: 0.75rem; background: var(--background-deep); border-radius: var(--radius);">
+                                    <h5 style="font-weight: 600; font-size: 0.9rem; color: var(--secondary); margin-bottom: 0.25rem;">MEAN/MERN</h5>
+                                    <p style="font-size: 0.75rem; color: var(--muted-foreground);">MongoDB, Express, Angular/React, Node.js</p>
+                                </div>
+                                <div style="padding: 0.75rem; background: var(--background-deep); border-radius: var(--radius);">
+                                    <h5 style="font-weight: 600; font-size: 0.9rem; color: var(--secondary); margin-bottom: 0.25rem;">LAMP</h5>
+                                    <p style="font-size: 0.75rem; color: var(--muted-foreground);">Linux, Apache, MySQL, PHP</p>
+                                </div>
+                                <div style="padding: 0.75rem; background: var(--background-deep); border-radius: var(--radius);">
+                                    <h5 style="font-weight: 600; font-size: 0.9rem; color: var(--secondary); margin-bottom: 0.25rem;">Django Stack</h5>
+                                    <p style="font-size: 0.75rem; color: var(--muted-foreground);">Python, Django, PostgreSQL, HTML/CSS/JS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Code Example -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">Full Stack Code Example</h3>
+                
+                <div class="glow-card">
+                    <p class="intro-text">
+                        This example shows how frontend, backend, and database work together in a real application. 
+                        The frontend makes API requests, the backend processes them and queries the database, 
+                        then returns data back to the frontend for display.
+                    </p>
+                    
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="code-language">JavaScript / SQL</span>
+                            <button class="code-copy">Copy</button>
+                        </div>
+                        <div class="code-content">// Frontend (React/JavaScript)
+function UserProfile({ userId }) {
+const [user, setUser] = useState(null);
+const [loading, setLoading] = useState(true);
+
+useEffect(() => {
+    fetchUserData(userId);
+}, [userId]);
+
+const fetchUserData = async (id) => {
+try {
+    const response = await fetch(`/api/users/${id}`);
+    const userData = await response.json();
+        setUser(userData);
+} catch (error) {
+    console.error('Error fetching user:', error);
+} finally {
+    setLoading(false);
+}
+    };
+
+if (loading) return <div>Loading...</div>;
+
+return (
+    <div className="user-profile">
+        <h1>{user.name}</h1>
+        <p>{user.email}</p>
+        <p>Joined: {new Date(user.createdAt).toLocaleDateString()}</p>
+        </div>
+);
+    }
+
+// Backend API (Node.js/Express)
+const express = require('express');
+const { Pool } = require('pg');
+const app = express();
+
+// Database connection
+const pool = new Pool({
+                connectionString: process.env.DATABASE_URL
+            });
+
+// Get user by ID
+app.get('/api/users/:id', async (req, res) => {
+try {
+    const { id } = req.params;
+    // Query database
+    const result = await pool.query(
+        'SELECT id, name, email, created_at FROM users WHERE id = $1',
+        [id]
+    );
+                            
+    if (result.rows.length === 0) {
+        return res.status(404).json({ error: 'User not found' });
+    }
+                            
+const user = result.rows[0];
+        res.json({
+            id: user.id,
+            name: user.name,
+            email: user.email,
+            createdAt: user.created_at
+        });            
+            } catch (error) {
+                    console.error('Database error:', error);
+                    res.status(500).json({ error: 'Internal server error' });
+                    }
+            });
+
+    // Database Schema (PostgreSQL)
+        CREATE TABLE users (
+            id SERIAL PRIMARY KEY,
+            name VARCHAR(100) NOT NULL,
+            email VARCHAR(255) UNIQUE NOT NULL,
+            password_hash VARCHAR(255) NOT NULL,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        );
+
+                CREATE INDEX idx_users_email ON users(email);</div>
+                    </div>
+                    
+                    <div class="glow-card" style="margin-top: 2rem; background: var(--muted); padding: 1.5rem;">
+                        <h4 class="journey-title" style="color: var(--primary); margin-bottom: 1rem;">Full stack components:</h4>
+                        <ul style="color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.6;">
+                            <li><strong>Frontend (React)</strong> - User interface with state management and API calls</li>
+                            <li><strong>Backend API (Express)</strong> - RESTful endpoints with error handling</li>
+                            <li><strong>Database (PostgreSQL)</strong> - Structured data storage with indexes</li>
+                            <li><strong>HTTP Communication</strong> - Frontend and backend data exchange</li>
+                            <li><strong>Error Handling</strong> - Graceful error management at each layer</li>
+                            <li><strong>Security</strong> - Input validation and safe database queries</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

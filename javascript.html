@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Power - DevPortfolio</title>
+    <meta name="description" content="Learn JavaScript fundamentals and interactive programming" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand gradient-text">DevPortfolio</a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Portfolio</a>
+                <a href="html.html" class="nav-link">HTML</a>
+                <a href="css.html" class="nav-link">CSS</a>
+                <a href="javascript.html" class="nav-link active">JavaScript</a>
+                <a href="bootstrap.html" class="nav-link">Bootstrap</a>
+                <a href="fullstack.html" class="nav-link">Full Stack</a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <header class="hero-section">
+                <h1 class="hero-title floating">JavaScript Power</h1>
+                <p class="hero-subtitle">JavaScript brings interactivity to web pages, enabling dynamic content, user interactions, and powerful web applications.</p>
+            </header>
+
+            <!-- Introduction -->
+            <section class="intro-section">
+                <div class="glow-card">
+                    <h3 class="section-title glow-text">What is JavaScript?</h3>
+                    <p class="intro-text">
+                        JavaScript is a programming language that runs in web browsers, making websites interactive and dynamic. 
+                        While HTML provides structure and CSS handles styling, JavaScript adds behavior and functionality.
+                    </p>
+                    <p class="intro-text">
+                        Modern JavaScript can manipulate the DOM, handle events, make HTTP requests, manage application state, 
+                        and even run on servers with Node.js. It's the language that powers the modern web.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Interactive Demo -->
+            <section class="skills-section">
+                <h3 class="section-heading glow-text">Interactive Demo</h3>
+                
+                <div class="glow-card" id="demoCard">
+                    <div style="text-align: center;">
+                        <h4 class="journey-title" style="color: var(--primary);">Live JavaScript Example</h4>
+                        <p id="message" style="color: var(--muted-foreground); margin: 1rem 0;">Click the button to see JavaScript in action!</p>
+                        <button id="colorButton" class="btn btn-primary">
+                            Change Background Color
+                        </button>
+                        <div style="margin-top: 1.5rem; padding: 1rem; background: var(--muted); border-radius: var(--radius);">
+                            <p style="font-size: 0.9rem; color: var(--muted-foreground);">
+                                This demo uses vanilla JavaScript to change colors and update text dynamically!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Concepts -->
+            <section class="skills-section">
+                <h3 class="section-heading glow-text">Core JavaScript Concepts</h3>
+                <div class="journey-grid">
+                    <div class="journey-card floating" style="animation-delay: 0s;">
+                        <div class="journey-icon bg-gradient-primary">
+                            <span>🎮</span>
+                        </div>
+                        <h4 class="journey-title">DOM Manipulation</h4>
+                        <p class="journey-description">
+                            JavaScript can dynamically change HTML content, styles, and structure. Select elements, 
+                            modify their properties, and create interactive experiences.
+                        </p>
+                    </div>
+
+                    <div class="journey-card floating" style="animation-delay: 0.2s;">
+                        <div class="journey-icon bg-gradient-secondary">
+                            <span>⚡</span>
+                        </div>
+                        <h4 class="journey-title">Event Handling</h4>
+                        <p class="journey-description">
+                            Respond to user interactions like clicks, keyboard input, and form submissions. 
+                            Make your websites truly interactive and responsive.
+                        </p>
+                    </div>
+
+                    <div class="journey-card floating" style="animation-delay: 0.4s;">
+                        <div class="journey-icon bg-gradient-accent">
+                            <span>🔄</span>
+                        </div>
+                        <h4 class="journey-title">Async Programming</h4>
+                        <p class="journey-description">
+                            Handle asynchronous operations with promises, async/await, and the Fetch API. 
+                            Load data from servers without blocking the user interface.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- JavaScript in Action -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">JavaScript in Action</h3>
+                
+                <div class="skills-grid">
+                    <div class="glow-card">
+                        <h4 class="journey-title" style="color: var(--secondary);">Variables & Functions</h4>
+                        <div style="background: var(--background-deep); padding: 1.5rem; border-radius: var(--radius); font-family: monospace; font-size: 0.9rem;">
+                            <div style="color: var(--foreground);"><span>let</span> message = "Hello World!";</div>
+                            <br>
+                            <div style="color: var(--foreground);"><span style="color: var(--primary);">fucntion</span> greet(name) {</div>
+                            <div style="color: var(--foreground); margin-left: 1rem;">return `Hello, ${name}!`;</div>
+                            <div style="color: var(--foreground);">}</div>
+                        </div>
+                    </div>
+
+                    <div class="glow-card">
+                        <h4 class="journey-title" style="color: var(--secondary);">Modern ES6+ Features</h4>
+                        <div style="background: var(--background-deep); padding: 1.5rem; border-radius: var(--radius); font-family: monospace; font-size: 0.9rem;">
+                            <div style="color: var(--foreground);"><span style="color: var(--accent);">const</span> users = await fetch('/api/users');</div>
+                            <br>
+                            <div style="color: var(--foreground);"><span style="color: var(--primary);">const</span> names = users.map(user => user.name);</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Code Example -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">Interactive JavaScript Examples</h3>
+                
+                <div class="glow-card">
+                    <p class="intro-text">
+                        Here are practical JavaScript examples showing DOM manipulation, event handling, and modern async programming. 
+                        These examples demonstrate core concepts you'll use in every JavaScript project.
+                    </p>
+                    
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="code-language">JavaScript</span>
+                            <button class="code-copy">Copy</button>
+                        </div>
+                        <div class="code-content">// Interactive Button Example
+let clickCount = 0;
+const colors = ['#667eea', '#764ba2', '#f093fb', '#f5576c', '#4facfe', '#00f2fe'];
+
+function changeBackground() {
+    // Get random color from array
+    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+    
+    // Update background color
+    document.body.style.backgroundColor = randomColor;
+    
+    // Update click counter
+    clickCount++;
+    
+    // Update message
+    const messageElement = document.getElementById('message');
+    messageElement.textContent = `Background changed! You've clicked ${clickCount} times.`;
+    
+    // Add some animation
+    messageElement.style.transform = 'scale(1.1)';
+    setTimeout(() => {
+        messageElement.style.transform = 'scale(1)';
+    }, 200);
+}
+
+// Add event listener when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    const button = document.getElementById('colorButton');
+    button.addEventListener('click', changeBackground);
+});
+
+// DOM Manipulation Example
+function createCard(title, content) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    
+    card.innerHTML = `
+        <h3>${title}</h3>
+        <p>${content}</p>
+        <button onclick="removeCard(this)">Remove</button>
+    `;
+    
+    document.getElementById('cardContainer').appendChild(card);
+}
+
+// Fetch API Example
+async function fetchUserData() {
+    try {
+        const response = await fetch('https://jsonplaceholder.typicode.com/users/1');
+        const user = await response.json();
+        
+        console.log('User data:', user);
+        return user;
+    } catch (error) {
+        console.error('Error fetching user data:', error);
+    }
+}</div>
+                    </div>
+                    
+                    <div class="glow-card" style="margin-top: 2rem; background: var(--muted); padding: 1.5rem;">
+                        <h4 class="journey-title" style="color: var(--primary); margin-bottom: 1rem;">What this code demonstrates?</h4>
+                        <ul style="color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.6;">
+                            <li><strong>Event listeners</strong> for handling user interactions</li>
+                            <li><strong>DOM manipulation</strong> to change element properties and content</li>
+                            <li><strong>Template literals</strong> for dynamic string creation</li>
+                            <li><strong>Array methods</strong> like Math.floor() and Math.random()</li>
+                            <li><strong>Async/await</strong> for handling API requests</li>
+                            <li><strong>Error handling</strong> with try-catch blocks</li>
+                            <li><strong>setTimeout</strong> for delayed animations</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

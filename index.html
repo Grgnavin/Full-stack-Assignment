@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio - Full Stack Developer</title>
+    <meta name="description" content="Portfolio showcasing my journey learning full-stack web development" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand gradient-text">GrgNavin</a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Portfolio</a>
+                <a href="html.html" class="nav-link">HTML</a>
+                <a href="css.html" class="nav-link">CSS</a>
+                <a href="javascript.html" class="nav-link">JavaScript</a>
+                <a href="bootstrap.html" class="nav-link">Bootstrap</a>
+                <a href="fullstack.html" class="nav-link">Full Stack</a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <header class="hero-section">
+                <h1 class="hero-title floating">Portfolio</h1>
+                <p class="hero-subtitle">Hi, I'm a passionate student learning full-stack development. Welcome to my digital showcase where code meets creativity.</p>
+            </header>
+
+            <!-- Introduction -->
+            <section class="intro-section">
+                <div class="glow-card">
+                    <div class="relative-container">
+                        <div class="glow-bg"></div>
+                        <h2 class="section-title glow-text">
+                            Building the Future
+                            <br />
+                            <span class="gradient-text">One Line of Code at a Time</span>
+                        </h2>
+                    </div>
+                    
+                    <p class="intro-text">
+                        I'm on an exciting journey to master full-stack development, exploring the endless possibilities 
+                        of web technologies. From crafting beautiful user interfaces to building robust backend systems, 
+                        I'm passionate about creating digital experiences that make a difference.
+                    </p>
+
+                    <!-- <div class="button-group">
+                        <button class="btn btn-primary">View My Projects</button>
+                        <button class="btn btn-outline">Get In Touch</button>
+                    </div> -->
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="skills-section">
+                <h3 class="section-heading glow-text">Current Skills & Progress</h3>
+                
+                <div class="skills-grid">
+                    <div class="skill-card floating" style="animation-delay: 0s;">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90" style="background: var(--gradient-primary);"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card floating" style="animation-delay: 0.2s;">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85" style="background: var(--gradient-secondary);"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card floating" style="animation-delay: 0.4s;">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80" style="background: var(--gradient-accent);"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card floating" style="animation-delay: 0.6s;">
+                        <div class="skill-header">
+                            <span class="skill-name">Bootstrap</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75" style="background: var(--gradient-primary);"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card floating" style="animation-delay: 0.8s;">
+                        <div class="skill-header">
+                            <span class="skill-name">Full Stack</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70" style="background: var(--gradient-secondary);"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learning Journey -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">My Learning Journey</h3>
+                
+                <div class="journey-grid">
+                    <div class="journey-card pulse-glow">
+                        <div class="journey-icon bg-gradient-primary">
+                            <span>🎯</span>
+                        </div>
+                        <h4 class="journey-title">Frontend Focus</h4>
+                        <p class="journey-description">
+                            Mastering HTML, CSS, and JavaScript to create stunning, interactive user interfaces.
+                        </p>
+                    </div>
+
+                    <div class="journey-card pulse-glow" style="animation-delay: 0.5s;">
+                        <div class="journey-icon bg-gradient-secondary">
+                            <span>⚡</span>
+                        </div>
+                        <h4 class="journey-title">Backend Exploration</h4>
+                        <p class="journey-description">
+                            Learning server-side technologies and database management for complete web solutions.
+                        </p>
+                    </div>
+
+                    <div class="journey-card pulse-glow" style="animation-delay: 1s;">
+                        <div class="journey-icon bg-gradient-accent">
+                            <span>🚀</span>
+                        </div>
+                        <h4 class="journey-title">Full Stack Vision</h4>
+                        <p class="journey-description">
+                            Combining frontend and backend skills to build complete, scalable web applications.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

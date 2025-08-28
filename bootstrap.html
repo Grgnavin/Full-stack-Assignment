@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Framework - DevPortfolio</title>
+    <meta name="description" content="Learn Bootstrap framework for rapid web development" />
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Cyberpunk overrides for Bootstrap components */
+        .btn {
+            background: linear-gradient(90deg, #00f0ff, #ff00ff) !important;
+            color: #fff !important;
+            border: 1px solid rgba(255, 0, 255, 0.5) !important;
+            box-shadow: 0 0 8px rgba(0, 255, 255, 0.7), 0 0 12px rgba(255, 0, 255, 0.7);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 12px rgba(0, 255, 255, 1), 0 0 18px rgba(255, 0, 255, 1);
+        }
+        .card {
+            background: linear-gradient(135deg, #1a1a1a, #2b2b2b) !important;
+            color: #fff !important;
+            border: 1px solid rgba(0, 255, 255, 0.2) !important;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+        }
+        .badge {
+            box-shadow: 0 0 5px rgba(0, 255, 255, 0.7);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand gradient-text">DevPortfolio</a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Portfolio</a>
+                <a href="html.html" class="nav-link">HTML</a>
+                <a href="css.html" class="nav-link">CSS</a>
+                <a href="javascript.html" class="nav-link">JavaScript</a>
+                <a href="bootstrap.html" class="nav-link active">Bootstrap</a>
+                <a href="fullstack.html" class="nav-link">Full Stack</a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <header class="hero-section">
+                <h1 class="hero-title floating">Bootstrap Framework</h1>
+                <p class="hero-subtitle">Bootstrap is a powerful CSS framework that helps you build responsive, mobile-first websites quickly and efficiently.</p>
+            </header>
+
+            <!-- Introduction -->
+            <section class="intro-section">
+                <div class="glow-card">
+                    <h3 class="section-title glow-text">Why Bootstrap?</h3>
+                    <p class="intro-text">
+                        Bootstrap is the world's most popular CSS framework for building responsive, mobile-first projects. 
+                        It provides a comprehensive collection of HTML, CSS, and JavaScript components that help you 
+                        build professional websites faster.
+                    </p>
+                    <p class="intro-text">
+                        With Bootstrap, you get a consistent design system, cross-browser compatibility, and a responsive 
+                        grid system that automatically adapts to different screen sizes. It's perfect for rapid prototyping 
+                        and production-ready applications.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Key Features -->
+            <section class="skills-section">
+                <h3 class="section-heading glow-text">Bootstrap Features</h3>
+                
+                <div class="journey-grid">
+                    <div class="journey-card floating" style="animation-delay: 0s;">
+                        <div class="journey-icon bg-gradient-primary">
+                            <span>📱</span>
+                        </div>
+                        <h4 class="journey-title">Grid System</h4>
+                        <p class="journey-description">
+                            Bootstrap's 12-column grid system makes it easy to create responsive layouts that work on all devices.
+                        </p>
+                    </div>
+
+                    <div class="journey-card floating" style="animation-delay: 0.2s;">
+                        <div class="journey-icon bg-gradient-secondary">
+                            <span>🧩</span>
+                        </div>
+                        <h4 class="journey-title">Pre-built Components</h4>
+                        <p class="journey-description">
+                            Save time with ready-made components like navigation bars, cards, modals, and forms.
+                        </p>
+                    </div>
+
+                    <div class="journey-card floating" style="animation-delay: 0.4s;">
+                        <div class="journey-icon bg-gradient-accent">
+                            <span>🎨</span>
+                        </div>
+                        <h4 class="journey-title">Utility Classes</h4>
+                        <p class="journey-description">
+                            Quickly style elements with utility classes for spacing, colors, typography, and positioning.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bootstrap Components Demo -->
+            <section class="skills-section">
+                <h3 class="section-heading glow-text">Bootstrap-Inspired Components</h3>
+                
+                <div class="journey-grid">
+                    <div class="glow-card">
+                        <h4 class="journey-title" style="color: var(--primary);">Buttons</h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem; margin: 1rem 0;">
+                            <button class="btn btn-primary demo-button">Primary Button</button>
+                            <button class="btn btn-outline demo-button">Secondary</button>
+                            <button class="btn btn-outline demo-button" style="border-color: var(--accent); color: var(--accent);">Outline</button>
+                        </div>
+                    </div>
+
+                    <div class="glow-card">
+                        <h4 class="journey-title" style="color: var(--primary);">Alerts</h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem; margin: 1rem 0;">
+                            <div style="padding: 0.75rem; background: hsl(180, 100%, 50%, 0.1); border: 1px solid hsl(180, 100%, 50%, 0.2); border-radius: var(--radius); font-size: 0.9rem;">
+                                Success! Your action was completed.
+                            </div>
+                            <div style="padding: 0.75rem; background: hsl(0, 84%, 60%, 0.1); border: 1px solid hsl(0, 84%, 60%, 0.2); border-radius: var(--radius); font-size: 0.9rem;">
+                                Error! Something went wrong.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glow-card">
+                        <h4 class="journey-title" style="color: var(--primary);">Badges</h4>
+                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem 0;">
+                            <span class="badge" style="background: var(--primary); color: var(--primary-foreground);">New</span>
+                            <span class="badge" style="background: var(--secondary); color: var(--secondary-foreground);">Hot</span>
+                            <span class="badge" style="background: var(--accent); color: var(--accent-foreground);">Featured</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Grid System Example -->
+            <section class="journey-section">
+                <h3 class="section-heading glow-text">Bootstrap Grid System</h3>
+                
+                <div class="glow-card">
+                    <h4 class="journey-title" style="color: var(--secondary);">Responsive Grid Layout</h4>
+                    <p class="intro-text">
+                        Bootstrap's grid system divides the page into 12 columns. You can specify how many columns 
+                        an element should span on different screen sizes.
+                    </p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(12, 1fr); gap: 1rem; margin: 2rem 0;">
+                        <div style="grid-column: span 12; padding: 1rem; background: hsl(180, 100%, 50%, 0.1); border-radius: var(--radius); text-align: center; font-size: 0.9rem;">
+                            col-12 col-md-6 col-lg-4
+                        </div>
+                        <div style="grid-column: span 12; padding: 1rem; background: hsl(260, 100%, 60%, 0.1); border-radius: var(--radius); text-align: center; font-size: 0.9rem;">
+                            col-12 col-md-6 col-lg-4
+                        </div>
+                        <div style="grid-column: span 12; padding: 1rem; background: hsl(300, 100%, 60%, 0.1); border-radius: var(--radius); text-align: center; font-size: 0.9rem;">
+                            col-12 col-md-12 col-lg-4
+                        </div>
+                    </div>
+                    
+                    <div style="font-size: 0.9rem; color: var(--muted-foreground);">
+                        <strong>Breakpoints:</strong> sm (≥576px), md (≥768px), lg (≥992px), xl (≥1200px), xxl (≥1400px)
+                    </div>
+                </div>
+            </section>
+            <!-- Key Features Summary -->
+<section class="skills-section">
+    <h3 class="section-heading glow-text">Key Features of Bootstrap</h3>
+    
+    <div class="journey-grid">
+        <div class="glow-card floating" style="animation-delay: 0s;">
+            <h4 class="journey-title">Responsive Grid</h4>
+            <p class="journey-description">
+                Bootstrap's 12-column grid system ensures your website looks great on all devices.
+            </p>
+        </div>
+
+        <div class="glow-card floating" style="animation-delay: 0.2s;">
+            <h4 class="journey-title">Pre-built Components</h4>
+            <p class="journey-description">
+                Buttons, navbars, forms, cards, and more – ready to use and easy to customize.
+            </p>
+        </div>
+
+        <div class="glow-card floating" style="animation-delay: 0.4s;">
+            <h4 class="journey-title">Utility Classes</h4>
+            <p class="journey-description">
+                Quickly style elements with spacing, colors, typography, and layout helpers.
+            </p>
+        </div>
+
+        <div class="glow-card floating" style="animation-delay: 0.6s;">
+            <h4 class="journey-title">Responsive Components</h4>
+            <p class="journey-description">
+                Built-in responsiveness lets components adapt automatically to different screen sizes.
+            </p>
+        </div>
+
+        <div class="glow-card floating" style="animation-delay: 0.8s;">
+            <h4 class="journey-title">Customizable Themes</h4>
+            <p class="journey-description">
+                Easily change colors, typography, and layout with Bootstrap variables and utility classes.
+            </p>
+        </div>
+
+        <div class="glow-card floating" style="animation-delay: 1s;">
+            <h4 class="journey-title">JavaScript Plugins</h4>
+            <p class="journey-description">
+                Interactive components like modals, carousels, and tooltips with minimal JavaScript.
+            </p>
+        </div>
+    </div>
+</section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
